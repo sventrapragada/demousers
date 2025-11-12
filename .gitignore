@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+dist/
+build/
+.cache/
+.eslintcache
+
+# Frontend bundlers
+.vite/
+frontend/.vite/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.mypy_cache/
+.pytest_cache/
+
+# Databases & local state
+*.sqlite
+*.sqlite3
+*.db
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.log
